@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* FORCE DARK MODE BACKGROUND */
+html.dark body {
+    background-color: #020617 !important;
+    color: white !important;
+}
