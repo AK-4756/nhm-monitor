@@ -5,12 +5,6 @@
       "name": "Amit Verma",
       "role": "admin",
       "department": "NHM Gujarat HQ"
-    },
-    {
-      "user_id": "u_002",
-      "name": "Rahul Field",
-      "role": "auditor",
-      "assigned_district": "Rajkot"
     }
   ],
   "projects": [
@@ -18,37 +12,39 @@
       "project_id": "p_101",
       "project_name": "Rajkot PHC Unit 4",
       "district": "Rajkot",
-      "location": { "lat": 22.3039, "lng": 70.8022 },
+      "location": {
+        "lat": 22.3039,
+        "lng": 70.8022
+      },
       "budget": {
         "total_allocated": 5000000,
-        "amount_released": 2500000,
-        "utilization_percentage": 50
+        "amount_released": 2500000
       },
-      "current_status": "Under Construction",
-      "last_audit_date": "2025-11-20",
+      "status_code": "flagged",
       "anomalies": {
         "is_flagged": true,
-        "reason": "AI Mismatch: Funds released for Roof, but Image shows Foundation only."
+        "reason": "Funds released for Roof, but AI detected 'Foundation Level' only."
       },
-      "audit_history": []
+      "evidence": null
     },
     {
       "project_id": "p_102",
       "project_name": "Jamnagar Community Center",
       "district": "Jamnagar",
-      "location": { "lat": 22.4707, "lng": 70.0577 },
+      "location": {
+        "lat": 22.4707,
+        "lng": 70.0577
+      },
       "budget": {
         "total_allocated": 8000000,
-        "amount_released": 1000000,
-        "utilization_percentage": 12
+        "amount_released": 8000000
       },
-      "current_status": "Foundation",
-      "last_audit_date": "2025-11-18",
+      "status_code": "approved",
       "anomalies": {
         "is_flagged": false,
         "reason": "None"
       },
-      "audit_history": []
+      "evidence": null
     }
   ]
 }
